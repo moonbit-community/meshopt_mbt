@@ -6,187 +6,187 @@ import {
 }
 
 // Values
-pub fn analyze_coverage(FixedArray[UInt], FixedArray[Float], Int, Int) -> CoverageStatistics raise MeshoptError
+pub fn analyze_coverage(FixedArray[UInt32], FixedArray[Float], Int32, Int32) -> CoverageStatistics raise MeshoptError
 
-pub fn analyze_overdraw(FixedArray[UInt], FixedArray[Float], Int, Int) -> OverdrawStatistics raise MeshoptError
+pub fn analyze_overdraw(FixedArray[UInt32], FixedArray[Float], Int32, Int32) -> OverdrawStatistics raise MeshoptError
 
-pub fn analyze_vertex_cache(FixedArray[UInt], Int, cache_size? : UInt, warp_size? : UInt, primgroup_size? : UInt) -> VertexCacheStatistics raise MeshoptError
+pub fn analyze_vertex_cache(FixedArray[UInt32], Int32, cache_size? : UInt32, warp_size? : UInt32, primgroup_size? : UInt32) -> VertexCacheStatistics raise MeshoptError
 
-pub fn analyze_vertex_fetch(FixedArray[UInt], Int, Int) -> VertexFetchStatistics raise MeshoptError
+pub fn analyze_vertex_fetch(FixedArray[UInt32], Int32, Int32) -> VertexFetchStatistics raise MeshoptError
 
-pub fn build_meshlets(FixedArray[UInt], FixedArray[Float], Int, Int, Int, Int, cone_weight? : Float) -> MeshletBuild raise MeshoptError
+pub fn build_meshlets(FixedArray[UInt32], FixedArray[Float], Int32, Int32, Int32, Int32, cone_weight? : Float) -> MeshletBuild raise MeshoptError
 
-pub fn build_meshlets_bound(Int, Int, Int) -> Int raise MeshoptError
+pub fn build_meshlets_bound(Int32, Int32, Int32) -> Int32 raise MeshoptError
 
-pub fn build_meshlets_flex(FixedArray[UInt], FixedArray[Float], Int, Int, Int, Int, Int, cone_weight? : Float, split_factor? : Float) -> MeshletBuild raise MeshoptError
+pub fn build_meshlets_flex(FixedArray[UInt32], FixedArray[Float], Int32, Int32, Int32, Int32, Int32, cone_weight? : Float, split_factor? : Float) -> MeshletBuild raise MeshoptError
 
-pub fn build_meshlets_scan(FixedArray[UInt], Int, Int, Int) -> MeshletBuild raise MeshoptError
+pub fn build_meshlets_scan(FixedArray[UInt32], Int32, Int32, Int32) -> MeshletBuild raise MeshoptError
 
-pub fn build_meshlets_spatial(FixedArray[UInt], FixedArray[Float], Int, Int, Int, Int, Int, fill_weight? : Float) -> MeshletBuild raise MeshoptError
+pub fn build_meshlets_spatial(FixedArray[UInt32], FixedArray[Float], Int32, Int32, Int32, Int32, Int32, fill_weight? : Float) -> MeshletBuild raise MeshoptError
 
-pub fn compute_cluster_bounds(FixedArray[UInt], FixedArray[Float], Int, Int) -> Bounds raise MeshoptError
+pub fn compute_cluster_bounds(FixedArray[UInt32], FixedArray[Float], Int32, Int32) -> Bounds raise MeshoptError
 
-pub fn compute_meshlet_bounds(FixedArray[UInt], Bytes, Int, FixedArray[Float], Int, Int) -> Bounds raise MeshoptError
+pub fn compute_meshlet_bounds(FixedArray[UInt32], Bytes, Int32, FixedArray[Float], Int32, Int32) -> Bounds raise MeshoptError
 
-pub fn compute_position_exponent(FixedArray[Float], FixedArray[Float], Int, Int) -> Int raise MeshoptError
+pub fn compute_position_exponent(FixedArray[Float], FixedArray[Float], Int32, Int32) -> Int32 raise MeshoptError
 
-pub fn compute_sphere_bounds(FixedArray[Float], Int, Int, radii? : FixedArray[Float], radii_stride? : Int) -> Bounds raise MeshoptError
+pub fn compute_sphere_bounds(FixedArray[Float], Int32, Int32, radii? : FixedArray[Float], radii_stride? : Int32) -> Bounds raise MeshoptError
 
-pub fn decode_filter_color(Bytes, Int, Int) -> Bytes raise MeshoptError
+pub fn decode_filter_color(Bytes, Int32, Int32) -> Bytes raise MeshoptError
 
-pub fn decode_filter_exp(Bytes, Int, Int) -> Bytes raise MeshoptError
+pub fn decode_filter_exp(Bytes, Int32, Int32) -> Bytes raise MeshoptError
 
-pub fn decode_filter_oct(Bytes, Int, Int) -> Bytes raise MeshoptError
+pub fn decode_filter_oct(Bytes, Int32, Int32) -> Bytes raise MeshoptError
 
-pub fn decode_filter_quat(Bytes, Int, Int) -> Bytes raise MeshoptError
+pub fn decode_filter_quat(Bytes, Int32, Int32) -> Bytes raise MeshoptError
 
-pub fn decode_index_buffer(Bytes, Int) -> FixedArray[UInt] raise MeshoptError
+pub fn decode_index_buffer(Bytes, Int32) -> FixedArray[UInt32] raise MeshoptError
 
-pub fn decode_index_buffer_bytes(Bytes, Int, Int) -> Bytes raise MeshoptError
+pub fn decode_index_buffer_bytes(Bytes, Int32, Int32) -> Bytes raise MeshoptError
 
-pub fn decode_index_sequence(Bytes, Int) -> FixedArray[UInt] raise MeshoptError
+pub fn decode_index_sequence(Bytes, Int32) -> FixedArray[UInt32] raise MeshoptError
 
-pub fn decode_index_sequence_bytes(Bytes, Int, Int) -> Bytes raise MeshoptError
+pub fn decode_index_sequence_bytes(Bytes, Int32, Int32) -> Bytes raise MeshoptError
 
-pub fn decode_index_version(Bytes) -> Int
+pub fn decode_index_version(Bytes) -> Int32
 
-pub fn decode_meshlet(Bytes, Int, Int, Int, Int) -> MeshletDecode raise MeshoptError
+pub fn decode_meshlet(Bytes, Int32, Int32, Int32, Int32) -> MeshletDecode raise MeshoptError
 
-pub fn decode_meshlet_raw(Bytes, Int, Int) -> MeshletDecodeRaw raise MeshoptError
+pub fn decode_meshlet_raw(Bytes, Int32, Int32) -> MeshletDecodeRaw raise MeshoptError
 
-pub fn decode_vertex_buffer(Bytes, Int, Int) -> Bytes raise MeshoptError
+pub fn decode_vertex_buffer(Bytes, Int32, Int32) -> Bytes raise MeshoptError
 
-pub fn decode_vertex_version(Bytes) -> Int
+pub fn decode_vertex_version(Bytes) -> Int32
 
-pub fn dequantize_half(UInt) -> Float
+pub fn dequantize_half(UInt32) -> Float
 
-pub fn encode_filter_color(FixedArray[Float], Int, Int, Int) -> Bytes raise MeshoptError
+pub fn encode_filter_color(FixedArray[Float], Int32, Int32, Int32) -> Bytes raise MeshoptError
 
-pub fn encode_filter_exp(FixedArray[Float], Int, Int, Int, mode? : EncodeExpMode) -> Bytes raise MeshoptError
+pub fn encode_filter_exp(FixedArray[Float], Int32, Int32, Int32, mode? : EncodeExpMode) -> Bytes raise MeshoptError
 
-pub fn encode_filter_oct(FixedArray[Float], Int, Int, Int) -> Bytes raise MeshoptError
+pub fn encode_filter_oct(FixedArray[Float], Int32, Int32, Int32) -> Bytes raise MeshoptError
 
-pub fn encode_filter_quat(FixedArray[Float], Int, Int, Int) -> Bytes raise MeshoptError
+pub fn encode_filter_quat(FixedArray[Float], Int32, Int32, Int32) -> Bytes raise MeshoptError
 
-pub fn encode_index_buffer(FixedArray[UInt], Int) -> MeshoptData raise MeshoptError
+pub fn encode_index_buffer(FixedArray[UInt32], Int32) -> MeshoptData raise MeshoptError
 
-pub fn encode_index_buffer_bound(Int, Int) -> Int raise MeshoptError
+pub fn encode_index_buffer_bound(Int32, Int32) -> Int32 raise MeshoptError
 
-pub fn encode_index_sequence(FixedArray[UInt], Int) -> MeshoptData raise MeshoptError
+pub fn encode_index_sequence(FixedArray[UInt32], Int32) -> MeshoptData raise MeshoptError
 
-pub fn encode_index_sequence_bound(Int, Int) -> Int raise MeshoptError
+pub fn encode_index_sequence_bound(Int32, Int32) -> Int32 raise MeshoptError
 
-pub fn encode_index_version(Int) -> Unit raise MeshoptError
+pub fn encode_index_version(Int32) -> Unit raise MeshoptError
 
-pub fn encode_meshlet(FixedArray[UInt], Int, Bytes, Int) -> MeshoptData raise MeshoptError
+pub fn encode_meshlet(FixedArray[UInt32], Int32, Bytes, Int32) -> MeshoptData raise MeshoptError
 
-pub fn encode_meshlet_bound(Int, Int) -> Int raise MeshoptError
+pub fn encode_meshlet_bound(Int32, Int32) -> Int32 raise MeshoptError
 
-pub fn encode_vertex_buffer(Bytes, Int, Int) -> MeshoptData raise MeshoptError
+pub fn encode_vertex_buffer(Bytes, Int32, Int32) -> MeshoptData raise MeshoptError
 
-pub fn encode_vertex_buffer_bound(Int, Int) -> Int raise MeshoptError
+pub fn encode_vertex_buffer_bound(Int32, Int32) -> Int32 raise MeshoptError
 
-pub fn encode_vertex_buffer_level(Bytes, Int, Int, Int, Int) -> MeshoptData raise MeshoptError
+pub fn encode_vertex_buffer_level(Bytes, Int32, Int32, Int32, Int32) -> MeshoptData raise MeshoptError
 
-pub fn encode_vertex_version(Int) -> Unit raise MeshoptError
+pub fn encode_vertex_version(Int32) -> Unit raise MeshoptError
 
-pub fn extract_meshlet_indices(FixedArray[UInt]) -> (FixedArray[UInt], Bytes, Int) raise MeshoptError
+pub fn extract_meshlet_indices(FixedArray[UInt32]) -> (FixedArray[UInt32], Bytes, Int32) raise MeshoptError
 
-pub fn generate_adjacency_index_buffer(FixedArray[UInt], FixedArray[Float], Int, Int) -> FixedArray[UInt] raise MeshoptError
+pub fn generate_adjacency_index_buffer(FixedArray[UInt32], FixedArray[Float], Int32, Int32) -> FixedArray[UInt32] raise MeshoptError
 
-pub fn generate_position_remap(FixedArray[Float], Int, Int) -> FixedArray[UInt] raise MeshoptError
+pub fn generate_position_remap(FixedArray[Float], Int32, Int32) -> FixedArray[UInt32] raise MeshoptError
 
-pub fn generate_provoking_index_buffer(FixedArray[UInt], Int) -> ProvokingIndexBuffer raise MeshoptError
+pub fn generate_provoking_index_buffer(FixedArray[UInt32], Int32) -> ProvokingIndexBuffer raise MeshoptError
 
-pub fn generate_shadow_index_buffer(FixedArray[UInt], Bytes, Int, Int, Int) -> FixedArray[UInt] raise MeshoptError
+pub fn generate_shadow_index_buffer(FixedArray[UInt32], Bytes, Int32, Int32, Int32) -> FixedArray[UInt32] raise MeshoptError
 
-pub fn generate_shadow_index_buffer_multi(FixedArray[UInt], PackedStreams, Int) -> FixedArray[UInt] raise MeshoptError
+pub fn generate_shadow_index_buffer_multi(FixedArray[UInt32], PackedStreams, Int32) -> FixedArray[UInt32] raise MeshoptError
 
-pub fn generate_tangents(FixedArray[UInt], FixedArray[Float], Int, Int, FixedArray[Float], Int, FixedArray[Float], Int, options? : TangentOptions) -> FixedArray[Float] raise MeshoptError
+pub fn generate_tangents(FixedArray[UInt32], FixedArray[Float], Int32, Int32, FixedArray[Float], Int32, FixedArray[Float], Int32, options? : TangentOptions) -> FixedArray[Float] raise MeshoptError
 
-pub fn generate_tessellation_index_buffer(FixedArray[UInt], FixedArray[Float], Int, Int) -> FixedArray[UInt] raise MeshoptError
+pub fn generate_tessellation_index_buffer(FixedArray[UInt32], FixedArray[Float], Int32, Int32) -> FixedArray[UInt32] raise MeshoptError
 
-pub fn generate_vertex_remap_custom(FixedArray[UInt], FixedArray[Float], Int, Int, (UInt, UInt) -> Bool) -> (FixedArray[UInt], Int) raise MeshoptError
+pub fn generate_vertex_remap_custom(FixedArray[UInt32], FixedArray[Float], Int32, Int32, (UInt32, UInt32) -> Bool) -> (FixedArray[UInt32], Int32) raise MeshoptError
 
-pub fn generate_vertex_remap_custom_no_callback(FixedArray[Float], Int, Int) -> (FixedArray[UInt], Int) raise MeshoptError
+pub fn generate_vertex_remap_custom_no_callback(FixedArray[Float], Int32, Int32) -> (FixedArray[UInt32], Int32) raise MeshoptError
 
-pub fn generate_vertex_remap_indexed(FixedArray[UInt], Bytes, Int, Int) -> (FixedArray[UInt], Int) raise MeshoptError
+pub fn generate_vertex_remap_indexed(FixedArray[UInt32], Bytes, Int32, Int32) -> (FixedArray[UInt32], Int32) raise MeshoptError
 
-pub fn generate_vertex_remap_multi_indexed(FixedArray[UInt], PackedStreams, Int) -> (FixedArray[UInt], Int) raise MeshoptError
+pub fn generate_vertex_remap_multi_indexed(FixedArray[UInt32], PackedStreams, Int32) -> (FixedArray[UInt32], Int32) raise MeshoptError
 
-pub fn generate_vertex_remap_multi_unindexed(PackedStreams, Int) -> (FixedArray[UInt], Int) raise MeshoptError
+pub fn generate_vertex_remap_multi_unindexed(PackedStreams, Int32) -> (FixedArray[UInt32], Int32) raise MeshoptError
 
-pub fn generate_vertex_remap_unindexed(Bytes, Int, Int) -> (FixedArray[UInt], Int) raise MeshoptError
+pub fn generate_vertex_remap_unindexed(Bytes, Int32, Int32) -> (FixedArray[UInt32], Int32) raise MeshoptError
 
-pub fn opacity_map_compact(Bytes, Bytes, FixedArray[UInt], Int, FixedArray[Int], Int, Int) -> Int raise MeshoptError
+pub fn opacity_map_compact(Bytes, Bytes, FixedArray[UInt32], Int32, FixedArray[Int32], Int32, Int32) -> Int32 raise MeshoptError
 
-pub fn opacity_map_entry_size(Int, Int) -> Int raise MeshoptError
+pub fn opacity_map_entry_size(Int32, Int32) -> Int32 raise MeshoptError
 
-pub fn opacity_map_measure(FixedArray[UInt], FixedArray[Float], Int, Int, Int, Int, Int, Float) -> OpacityMapMeasure raise MeshoptError
+pub fn opacity_map_measure(FixedArray[UInt32], FixedArray[Float], Int32, Int32, Int32, Int32, Int32, Float) -> OpacityMapMeasure raise MeshoptError
 
-pub fn opacity_map_rasterize(Int, Int, FixedArray[Float], FixedArray[Float], FixedArray[Float], Bytes, Int, Int, Int, Int) -> Bytes raise MeshoptError
+pub fn opacity_map_rasterize(Int32, Int32, FixedArray[Float], FixedArray[Float], FixedArray[Float], Bytes, Int32, Int32, Int32, Int32) -> Bytes raise MeshoptError
 
-pub fn optimize_meshlet(FixedArray[UInt], Bytes, Int, Int) -> Unit raise MeshoptError
+pub fn optimize_meshlet(FixedArray[UInt32], Bytes, Int32, Int32) -> Unit raise MeshoptError
 
-pub fn optimize_meshlet_level(FixedArray[UInt], Bytes, Int, Int, Int) -> Unit raise MeshoptError
+pub fn optimize_meshlet_level(FixedArray[UInt32], Bytes, Int32, Int32, Int32) -> Unit raise MeshoptError
 
-pub fn optimize_overdraw(FixedArray[UInt], FixedArray[Float], Int, Int, threshold? : Float) -> FixedArray[UInt] raise MeshoptError
+pub fn optimize_overdraw(FixedArray[UInt32], FixedArray[Float], Int32, Int32, threshold? : Float) -> FixedArray[UInt32] raise MeshoptError
 
-pub fn optimize_vertex_cache(FixedArray[UInt], Int) -> FixedArray[UInt] raise MeshoptError
+pub fn optimize_vertex_cache(FixedArray[UInt32], Int32) -> FixedArray[UInt32] raise MeshoptError
 
-pub fn optimize_vertex_cache_fifo(FixedArray[UInt], Int, cache_size? : UInt) -> FixedArray[UInt] raise MeshoptError
+pub fn optimize_vertex_cache_fifo(FixedArray[UInt32], Int32, cache_size? : UInt32) -> FixedArray[UInt32] raise MeshoptError
 
-pub fn optimize_vertex_cache_strip(FixedArray[UInt], Int) -> FixedArray[UInt] raise MeshoptError
+pub fn optimize_vertex_cache_strip(FixedArray[UInt32], Int32) -> FixedArray[UInt32] raise MeshoptError
 
-pub fn optimize_vertex_fetch(FixedArray[UInt], Bytes, Int, Int) -> VertexFetchOptimization raise MeshoptError
+pub fn optimize_vertex_fetch(FixedArray[UInt32], Bytes, Int32, Int32) -> VertexFetchOptimization raise MeshoptError
 
-pub fn optimize_vertex_fetch_remap(FixedArray[UInt], Int) -> (FixedArray[UInt], Int) raise MeshoptError
+pub fn optimize_vertex_fetch_remap(FixedArray[UInt32], Int32) -> (FixedArray[UInt32], Int32) raise MeshoptError
 
-pub fn partition_clusters(FixedArray[UInt], FixedArray[UInt], FixedArray[Float], Int, Int, Int) -> (FixedArray[UInt], Int) raise MeshoptError
+pub fn partition_clusters(FixedArray[UInt32], FixedArray[UInt32], FixedArray[Float], Int32, Int32, Int32) -> (FixedArray[UInt32], Int32) raise MeshoptError
 
-pub fn quantize_float(Float, Int) -> Float raise MeshoptError
+pub fn quantize_float(Float, Int32) -> Float raise MeshoptError
 
-pub fn quantize_half(Float) -> UInt
+pub fn quantize_half(Float) -> UInt32
 
-pub fn quantize_snorm(Float, Int) -> Int raise MeshoptError
+pub fn quantize_snorm(Float, Int32) -> Int32 raise MeshoptError
 
-pub fn quantize_unorm(Float, Int) -> Int raise MeshoptError
+pub fn quantize_unorm(Float, Int32) -> Int32 raise MeshoptError
 
-pub fn remap_index_buffer_indexed(FixedArray[UInt], FixedArray[UInt]) -> FixedArray[UInt] raise MeshoptError
+pub fn remap_index_buffer_indexed(FixedArray[UInt32], FixedArray[UInt32]) -> FixedArray[UInt32] raise MeshoptError
 
-pub fn remap_index_buffer_unindexed(Int, FixedArray[UInt]) -> FixedArray[UInt] raise MeshoptError
+pub fn remap_index_buffer_unindexed(Int32, FixedArray[UInt32]) -> FixedArray[UInt32] raise MeshoptError
 
-pub fn remap_vertex_buffer(Bytes, Int, Int, Int, FixedArray[UInt]) -> Bytes raise MeshoptError
+pub fn remap_vertex_buffer(Bytes, Int32, Int32, Int32, FixedArray[UInt32]) -> Bytes raise MeshoptError
 
-pub fn simplify(FixedArray[UInt], FixedArray[Float], Int, Int, Int, Float, options? : SimplifyOptions) -> SimplifyResult raise MeshoptError
+pub fn simplify(FixedArray[UInt32], FixedArray[Float], Int32, Int32, Int32, Float, options? : SimplifyOptions) -> SimplifyResult raise MeshoptError
 
-pub fn simplify_points(FixedArray[Float], Int, Int, Int, colors? : FixedArray[Float], colors_stride? : Int, color_weight? : Float) -> (FixedArray[UInt], Int) raise MeshoptError
+pub fn simplify_points(FixedArray[Float], Int32, Int32, Int32, colors? : FixedArray[Float], colors_stride? : Int32, color_weight? : Float) -> (FixedArray[UInt32], Int32) raise MeshoptError
 
-pub fn simplify_prune(FixedArray[UInt], FixedArray[Float], Int, Int, Float) -> (FixedArray[UInt], Int) raise MeshoptError
+pub fn simplify_prune(FixedArray[UInt32], FixedArray[Float], Int32, Int32, Float) -> (FixedArray[UInt32], Int32) raise MeshoptError
 
-pub fn simplify_scale(FixedArray[Float], Int, Int) -> Float raise MeshoptError
+pub fn simplify_scale(FixedArray[Float], Int32, Int32) -> Float raise MeshoptError
 
-pub fn simplify_sloppy(FixedArray[UInt], FixedArray[Float], Int, Int, vertex_lock? : Bytes, Int, Float) -> SimplifyResult raise MeshoptError
+pub fn simplify_sloppy(FixedArray[UInt32], FixedArray[Float], Int32, Int32, vertex_lock? : Bytes, Int32, Float) -> SimplifyResult raise MeshoptError
 
-pub fn simplify_with_attributes(FixedArray[UInt], FixedArray[Float], Int, Int, FixedArray[Float], Int, FixedArray[Float], Int, vertex_lock? : Bytes, Int, Float, options? : SimplifyOptions) -> SimplifyResult raise MeshoptError
+pub fn simplify_with_attributes(FixedArray[UInt32], FixedArray[Float], Int32, Int32, FixedArray[Float], Int32, FixedArray[Float], Int32, vertex_lock? : Bytes, Int32, Float, options? : SimplifyOptions) -> SimplifyResult raise MeshoptError
 
-pub fn simplify_with_update(FixedArray[UInt], FixedArray[Float], Int, Int, attributes? : FixedArray[Float], attributes_stride? : Int, weights? : FixedArray[Float], attribute_count? : Int, vertex_lock? : Bytes, Int, Float, options? : SimplifyOptions) -> (Int, Float) raise MeshoptError
+pub fn simplify_with_update(FixedArray[UInt32], FixedArray[Float], Int32, Int32, attributes? : FixedArray[Float], attributes_stride? : Int32, weights? : FixedArray[Float], attribute_count? : Int32, vertex_lock? : Bytes, Int32, Float, options? : SimplifyOptions) -> (Int32, Float) raise MeshoptError
 
-pub fn spatial_cluster_points(FixedArray[Float], Int, Int, Int) -> FixedArray[UInt] raise MeshoptError
+pub fn spatial_cluster_points(FixedArray[Float], Int32, Int32, Int32) -> FixedArray[UInt32] raise MeshoptError
 
-pub fn spatial_sort_remap(FixedArray[Float], Int, Int) -> FixedArray[UInt] raise MeshoptError
+pub fn spatial_sort_remap(FixedArray[Float], Int32, Int32) -> FixedArray[UInt32] raise MeshoptError
 
-pub fn spatial_sort_triangles(FixedArray[UInt], FixedArray[Float], Int, Int) -> FixedArray[UInt] raise MeshoptError
+pub fn spatial_sort_triangles(FixedArray[UInt32], FixedArray[Float], Int32, Int32) -> FixedArray[UInt32] raise MeshoptError
 
-pub fn stripify_bound(Int) -> Int raise MeshoptError
+pub fn stripify_bound(Int32) -> Int32 raise MeshoptError
 
-pub fn stripify_indices(FixedArray[UInt], Int, restart_index? : UInt) -> (FixedArray[UInt], Int) raise MeshoptError
+pub fn stripify_indices(FixedArray[UInt32], Int32, restart_index? : UInt32) -> (FixedArray[UInt32], Int32) raise MeshoptError
 
-pub fn unstripify_bound(Int) -> Int raise MeshoptError
+pub fn unstripify_bound(Int32) -> Int32 raise MeshoptError
 
-pub fn unstripify_indices(FixedArray[UInt], restart_index? : UInt) -> (FixedArray[UInt], Int) raise MeshoptError
+pub fn unstripify_indices(FixedArray[UInt32], restart_index? : UInt32) -> (FixedArray[UInt32], Int32) raise MeshoptError
 
-pub let version : Int
+pub let version : Int32
 
 // Errors
 pub suberror MeshoptError {
@@ -209,10 +209,10 @@ pub struct Bounds {
   cone_axis_y : Float
   cone_axis_z : Float
   cone_cutoff : Float
-  cone_axis_s8_x : Int
-  cone_axis_s8_y : Int
-  cone_axis_s8_z : Int
-  cone_cutoff_s8 : Int
+  cone_axis_s8_x : Int32
+  cone_axis_s8_y : Int32
+  cone_axis_s8_z : Int32
+  cone_cutoff_s8 : Int32
 } derive(Eq, @debug.Debug)
 pub fn Bounds::equal(Self, Self) -> Bool
 pub fn Bounds::not_equal(Self, Self) -> Bool
@@ -239,10 +239,10 @@ pub fn EncodeExpMode::not_equal(Self, Self) -> Bool
 pub fn EncodeExpMode::to_repr(Self) -> @debug.Repr
 
 pub struct MeshletBuild {
-  meshlets : FixedArray[UInt]
-  vertices : FixedArray[UInt]
+  meshlets : FixedArray[UInt32]
+  vertices : FixedArray[UInt32]
   triangles : Bytes
-  meshlet_count : Int
+  meshlet_count : Int32
 } derive(Eq, @debug.Debug)
 pub fn MeshletBuild::equal(Self, Self) -> Bool
 pub fn MeshletBuild::not_equal(Self, Self) -> Bool
@@ -257,8 +257,8 @@ pub fn MeshletDecode::not_equal(Self, Self) -> Bool
 pub fn MeshletDecode::to_repr(Self) -> @debug.Repr
 
 pub struct MeshletDecodeRaw {
-  vertices : FixedArray[UInt]
-  triangles : FixedArray[UInt]
+  vertices : FixedArray[UInt32]
+  triangles : FixedArray[UInt32]
 } derive(Eq, @debug.Debug)
 pub fn MeshletDecodeRaw::equal(Self, Self) -> Bool
 pub fn MeshletDecodeRaw::not_equal(Self, Self) -> Bool
@@ -266,7 +266,7 @@ pub fn MeshletDecodeRaw::to_repr(Self) -> @debug.Repr
 
 pub struct MeshoptData {
   data : Bytes
-  length : Int
+  length : Int32
 } derive(Eq, @debug.Debug)
 pub fn MeshoptData::equal(Self, Self) -> Bool
 pub fn MeshoptData::not_equal(Self, Self) -> Bool
@@ -274,17 +274,17 @@ pub fn MeshoptData::to_repr(Self) -> @debug.Repr
 
 pub struct OpacityMapMeasure {
   levels : Bytes
-  sources : FixedArray[UInt]
-  omm_indices : FixedArray[Int]
-  count : Int
+  sources : FixedArray[UInt32]
+  omm_indices : FixedArray[Int32]
+  count : Int32
 } derive(Eq, @debug.Debug)
 pub fn OpacityMapMeasure::equal(Self, Self) -> Bool
 pub fn OpacityMapMeasure::not_equal(Self, Self) -> Bool
 pub fn OpacityMapMeasure::to_repr(Self) -> @debug.Repr
 
 pub struct OverdrawStatistics {
-  pixels_covered : UInt
-  pixels_shaded : UInt
+  pixels_covered : UInt32
+  pixels_shaded : UInt32
   overdraw : Float
 } derive(Eq, @debug.Debug)
 pub fn OverdrawStatistics::equal(Self, Self) -> Bool
@@ -293,51 +293,51 @@ pub fn OverdrawStatistics::to_repr(Self) -> @debug.Repr
 
 pub struct PackedStreams {
   source : Bytes
-  offsets : FixedArray[Int]
-  sizes : FixedArray[Int]
-  strides : FixedArray[Int]
-  stream_count : Int
+  offsets : FixedArray[Int32]
+  sizes : FixedArray[Int32]
+  strides : FixedArray[Int32]
+  stream_count : Int32
 } derive(Eq, @debug.Debug)
 pub fn PackedStreams::equal(Self, Self) -> Bool
-pub fn PackedStreams::new(Bytes, FixedArray[Int], FixedArray[Int], FixedArray[Int], Int) -> Self
+pub fn PackedStreams::new(Bytes, FixedArray[Int32], FixedArray[Int32], FixedArray[Int32], Int32) -> Self
 pub fn PackedStreams::not_equal(Self, Self) -> Bool
 pub fn PackedStreams::to_repr(Self) -> @debug.Repr
 
 pub struct ProvokingIndexBuffer {
-  indices : FixedArray[UInt]
-  reorder : FixedArray[UInt]
-  reorder_count : Int
+  indices : FixedArray[UInt32]
+  reorder : FixedArray[UInt32]
+  reorder_count : Int32
 } derive(Eq, @debug.Debug)
 pub fn ProvokingIndexBuffer::equal(Self, Self) -> Bool
 pub fn ProvokingIndexBuffer::not_equal(Self, Self) -> Bool
 pub fn ProvokingIndexBuffer::to_repr(Self) -> @debug.Repr
 
-pub struct SimplifyOptions(UInt) derive(Eq, @debug.Debug)
-pub fn SimplifyOptions::bits(Self) -> UInt
+pub struct SimplifyOptions(UInt32) derive(Eq, @debug.Debug)
+pub fn SimplifyOptions::bits(Self) -> UInt32
 pub fn SimplifyOptions::equal(Self, Self) -> Bool
 pub fn SimplifyOptions::new(lock_border? : Bool, sparse? : Bool, error_absolute? : Bool, prune? : Bool, regularize? : Bool, permissive? : Bool, regularize_light? : Bool) -> Self
 pub fn SimplifyOptions::not_equal(Self, Self) -> Bool
 pub fn SimplifyOptions::to_repr(Self) -> @debug.Repr
 
 pub struct SimplifyResult {
-  indices : FixedArray[UInt]
-  index_count : Int
+  indices : FixedArray[UInt32]
+  index_count : Int32
   error : Float
 } derive(Eq, @debug.Debug)
 pub fn SimplifyResult::equal(Self, Self) -> Bool
 pub fn SimplifyResult::not_equal(Self, Self) -> Bool
 pub fn SimplifyResult::to_repr(Self) -> @debug.Repr
 
-pub struct TangentOptions(UInt) derive(Eq, @debug.Debug)
-pub fn TangentOptions::bits(Self) -> UInt
+pub struct TangentOptions(UInt32) derive(Eq, @debug.Debug)
+pub fn TangentOptions::bits(Self) -> UInt32
 pub fn TangentOptions::equal(Self, Self) -> Bool
 pub fn TangentOptions::new(compatible? : Bool, zero_fallback? : Bool) -> Self
 pub fn TangentOptions::not_equal(Self, Self) -> Bool
 pub fn TangentOptions::to_repr(Self) -> @debug.Repr
 
 pub struct VertexCacheStatistics {
-  vertices_transformed : UInt
-  warps_executed : UInt
+  vertices_transformed : UInt32
+  warps_executed : UInt32
   acmr : Float
   atvr : Float
 } derive(Eq, @debug.Debug)
@@ -347,15 +347,15 @@ pub fn VertexCacheStatistics::to_repr(Self) -> @debug.Repr
 
 pub struct VertexFetchOptimization {
   vertices : Bytes
-  indices : FixedArray[UInt]
-  unique_vertex_count : Int
+  indices : FixedArray[UInt32]
+  unique_vertex_count : Int32
 } derive(Eq, @debug.Debug)
 pub fn VertexFetchOptimization::equal(Self, Self) -> Bool
 pub fn VertexFetchOptimization::not_equal(Self, Self) -> Bool
 pub fn VertexFetchOptimization::to_repr(Self) -> @debug.Repr
 
 pub struct VertexFetchStatistics {
-  bytes_fetched : UInt
+  bytes_fetched : UInt32
   overfetch : Float
 } derive(Eq, @debug.Debug)
 pub fn VertexFetchStatistics::equal(Self, Self) -> Bool

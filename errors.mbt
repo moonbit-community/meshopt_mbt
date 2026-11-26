@@ -1,7 +1,8 @@
 ///|
+#derive(Debug, Eq)
 pub suberror MeshoptError {
   MeshoptError(String)
-} derive(Debug, Eq)
+}
 
 ///|
 fn require(condition : Bool, message : String) -> Unit raise MeshoptError {

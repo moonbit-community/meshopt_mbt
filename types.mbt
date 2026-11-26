@@ -1,88 +1,101 @@
 ///|
+#derive(Debug, Eq)
 pub struct VertexCacheStatistics {
   vertices_transformed : UInt32
   warps_executed : UInt32
   acmr : Float
   atvr : Float
-} derive(Debug, Eq)
+}
 
 ///|
+#derive(Debug, Eq)
 pub struct VertexFetchStatistics {
   bytes_fetched : UInt32
   overfetch : Float
-} derive(Debug, Eq)
+}
 
 ///|
+#derive(Debug, Eq)
 pub struct OverdrawStatistics {
   pixels_covered : UInt32
   pixels_shaded : UInt32
   overdraw : Float
-} derive(Debug, Eq)
+}
 
 ///|
+#derive(Debug, Eq)
 pub struct CoverageStatistics {
   coverage_x : Float
   coverage_y : Float
   coverage_z : Float
   extent : Float
-} derive(Debug, Eq)
+}
 
 ///|
+#derive(Debug, Eq)
 pub struct MeshoptData {
   data : Bytes
   length : Int32
-} derive(Debug, Eq)
+}
 
 ///|
+#derive(Debug, Eq)
 pub struct VertexFetchOptimization {
   vertices : Bytes
   indices : FixedArray[UInt32]
   unique_vertex_count : Int32
-} derive(Debug, Eq)
+}
 
 ///|
+#derive(Debug, Eq)
 pub struct ProvokingIndexBuffer {
   indices : FixedArray[UInt32]
   reorder : FixedArray[UInt32]
   reorder_count : Int32
-} derive(Debug, Eq)
+}
 
 ///|
+#derive(Debug, Eq)
 pub struct SimplifyResult {
   indices : FixedArray[UInt32]
   index_count : Int32
   error : Float
-} derive(Debug, Eq)
+}
 
 ///|
+#derive(Debug, Eq)
 pub struct MeshletBuild {
   meshlets : FixedArray[UInt32]
   vertices : FixedArray[UInt32]
   triangles : Bytes
   meshlet_count : Int32
-} derive(Debug, Eq)
+}
 
 ///|
+#derive(Debug, Eq)
 pub struct MeshletDecodeRaw {
   vertices : FixedArray[UInt32]
   triangles : FixedArray[UInt32]
-} derive(Debug, Eq)
+}
 
 ///|
+#derive(Debug, Eq)
 pub struct MeshletDecode {
   vertices : Bytes
   triangles : Bytes
-} derive(Debug, Eq)
+}
 
 ///|
+#derive(Debug, Eq)
 pub struct OpacityMapMeasure {
   levels : Bytes
   sources : FixedArray[UInt32]
   omm_indices : FixedArray[Int32]
   count : Int32
-} derive(Debug, Eq)
+}
 
 ///|
+#derive(Debug, Eq)
 pub struct Bounds {
   center_x : Float
   center_y : Float
@@ -99,15 +112,16 @@ pub struct Bounds {
   cone_axis_s8_y : Int32
   cone_axis_s8_z : Int32
   cone_cutoff_s8 : Int32
-} derive(Debug, Eq)
+}
 
 ///|
+#derive(Debug, Eq)
 pub enum EncodeExpMode {
   Separate
   SharedVector
   SharedComponent
   Clamped
-} derive(Debug, Eq)
+}
 
 ///|
 fn init {
@@ -128,7 +142,8 @@ fn EncodeExpMode::to_int(self : EncodeExpMode) -> Int32 {
 }
 
 ///|
-pub struct SimplifyOptions(UInt32) derive(Debug, Eq)
+#derive(Debug, Eq)
+pub struct SimplifyOptions(UInt32)
 
 ///|
 pub fn SimplifyOptions::new(
@@ -171,7 +186,8 @@ pub fn SimplifyOptions::bits(self : SimplifyOptions) -> UInt32 {
 }
 
 ///|
-pub struct VertexLockFlags(Byte) derive(Debug, Eq)
+#derive(Debug, Eq)
+pub struct VertexLockFlags(Byte)
 
 ///|
 pub fn VertexLockFlags::new(
@@ -198,7 +214,8 @@ pub fn VertexLockFlags::byte(self : VertexLockFlags) -> Byte {
 }
 
 ///|
-pub struct TangentOptions(UInt32) derive(Debug, Eq)
+#derive(Debug, Eq)
+pub struct TangentOptions(UInt32)
 
 ///|
 pub fn TangentOptions::new(
@@ -221,13 +238,14 @@ pub fn TangentOptions::bits(self : TangentOptions) -> UInt32 {
 }
 
 ///|
+#derive(Debug, Eq)
 pub struct PackedStreams {
   source : Bytes
   offsets : FixedArray[Int32]
   sizes : FixedArray[Int32]
   strides : FixedArray[Int32]
   stream_count : Int32
-} derive(Debug, Eq)
+}
 
 ///|
 pub fn PackedStreams::new(

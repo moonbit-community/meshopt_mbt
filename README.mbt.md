@@ -140,7 +140,7 @@ spatial sorting.
 For native memory-safety smoke testing, run:
 
 ```bash
-scripts/asan-smoke.sh
+moon run --target native scripts/asan-smoke.mbtx
 ```
 
 This compiles the native wrapper and vendored meshoptimizer sources with
